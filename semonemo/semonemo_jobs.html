@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko" style="scroll-behavior:smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>판교잡 - 세모네모 스튜디오 인턴 채용</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#dcdcdc url() ;font-family:"Gulim","굴림","Dotum","돋움",sans-serif;font-size:12px;color:#333;line-height:1.45}
+.page{max-width:900px;margin:0 auto;display:grid;grid-template-columns:150px 1fr 150px;gap:8px;padding:8px}
+.side{display:flex;flex-direction:column;gap:8px}
+.main{background:#fff;border:1px solid #9a9a9a;min-width:0;position:relative}
+
+/* ===== 광고칸 ===== */
+.ad{position:relative;border:1px solid #888;overflow:hidden;text-align:center;font-weight:bold;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px 6px 8px}
+.ad::before{content:"광고";position:absolute;top:0;left:0;background:#555;color:#fff;font-size:9px;font-weight:normal;padding:1px 4px}
+.ad img{display:block;width:100%}
+.ad.tall{height:300px}
+.ad.sq{height:150px}
+.ad.wide{height:90px;margin:8px}
+.a1{background:linear-gradient(#ff0,#f90);color:#c00;font-size:14px}
+.a1 em{font-style:normal;display:block;color:#00f;font-size:13px;animation:bl .6s steps(1) infinite}
+.a2{background:linear-gradient(135deg,#0ff,#f0f);color:#fff;text-shadow:1px 1px 0 #000;font-size:13px}
+.a3{background:#000;color:#0f0;font-family:"Courier New",monospace;font-size:12px}
+.a4{background:repeating-linear-gradient(45deg,#fff 0 8px,#ffd6d6 8px 16px);color:#d00;font-size:14px}
+.a4 small{color:#00c;font-size:11px}
+@keyframes bl{50%{visibility:hidden}}
+.mob{display:none}
+@media(max-width:720px){
+  .page{grid-template-columns:1fr;padding:0}
+  .side{display:none}
+  .mob{display:flex}
+}
+
+/* ===== 헤더 ===== */
+.top{background:linear-gradient(#5a8ef0,#1d4fc4);border-bottom:3px solid #f60;padding:7px 8px;display:flex;align-items:center;gap:6px}
+.logoTxt{color:#fff;font-weight:bold;font-size:14px;font-style:italic;text-shadow:2px 2px 0 #f60;white-space:nowrap}
+.sch{flex:1;display:flex;border:2px solid #f60}
+.sch span{flex:1;background:#fff;color:#aaa;font-size:11px;padding:2px 4px}
+.sch b{background:#f60;color:#fff;font-size:11px;padding:2px 6px}
+.gnb{display:flex;background:#e8eefc;border-bottom:1px solid #9ab}
+.gnb a{flex:1;text-align:center;font-size:11px;padding:4px 0;border-right:1px solid #9ab;color:#1d4fc4;text-decoration:underline}
+.gnb a:hover{background:#fff;color:#c00;font-weight:bold}
+.tc{scroll-margin-top:72px}
+.cp{display:flex;gap:8px;align-items:center;padding:8px;border-bottom:1px dotted #aaa;background:linear-gradient(#fff,#f2f5ff)}
+.lg{width:58px;height:58px;border:1px solid #bbb;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci{font-size:10.5px;color:#888}
+.avg{float:right;font-weight:normal;color:#f60;font-size:11px}
+.gr,.self{color:#999;font-size:10.5px}
+.bar{display:flex;align-items:center;gap:6px;padding:5px 7px;border-top:1px solid #ddd;font-size:11px}
+.bar:first-of-type{border-top:0}
+.bar span{width:62px;color:#666;flex-shrink:0}
+.bar .tr{flex:1;display:block}
+.bar i{display:block;height:11px;background:linear-gradient(#ff7070,#d00);border:1px solid #900}
+.bar em{font-style:normal;color:#d00;font-weight:bold;font-size:10.5px;width:28px;flex-shrink:0;text-align:right}
+.tick{background:#ffffc0;border-bottom:1px dashed #cc0;overflow:hidden;white-space:nowrap;font-size:11px;padding:3px 0}
+.tick p{display:inline-block;padding-left:100%;animation:fl 18s linear infinite}
+.tick b{color:#f00}
+@keyframes fl{to{transform:translateX(-100%)}}
+
+/* ===== 공고 ===== */
+.hd{padding:10px 8px;border-bottom:2px solid #1d4fc4}
+.bd{display:inline-block;font-size:10px;font-weight:bold;padding:0 3px;border:1px solid;margin-right:2px}
+.bd.r{background:#f00;color:#ff0;border-color:#f00;animation:bl .7s steps(1) infinite}
+.bd.o{color:#f60;border-color:#f60}
+.co{font-size:12px}
+.co b{color:#1d4fc4}
+h1{font-size:14px;line-height:1.4;margin-top:5px}
+h1 u{color:#c00;text-decoration:none;background:#ff0}
+.mt{font-size:10px;color:#999;margin-top:4px}
+.mt b{color:#f00}
+
+.box{margin:8px;border:1px solid #bbb}
+.bt{background:linear-gradient(#fff,#ddd);border-bottom:1px solid #bbb;padding:4px 7px;font-weight:bold;font-size:12px}
+.bt::before{content:"▶ ";color:#f60}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+th,td{border-top:1px solid #ddd;padding:5px 7px;text-align:left}
+tr:first-child th,tr:first-child td{border-top:0}
+th{width:70px;background:#f3f3f3;color:#666;font-weight:normal;border-right:1px solid #ddd}
+td b{color:#f00}
+
+.wf{display:grid;grid-template-columns:1fr 1fr}
+.wf div{padding:5px 7px;border-top:1px solid #ddd;font-size:11.5px}
+.wf div:nth-child(odd){border-right:1px solid #ddd}
+.wf div:nth-child(-n+2){border-top:0}
+
+/* ===== 리뷰 ===== */
+.rv{display:flex;gap:7px;padding:7px;border-top:1px solid #ddd;align-items:flex-start}
+.rv:first-of-type{border-top:0}
+.pf{width:36px;height:36px;border:1px solid #999;background:#eee;font-size:20px;line-height:34px;text-align:center;flex-shrink:0;cursor:pointer}
+.rv .nm{font-size:11px;cursor:pointer}
+.rv .nm b{color:#1d4fc4;text-decoration:underline}
+.rv .nm i{font-style:normal;color:#999;font-size:10px}
+.rv .st{color:#fc0;font-size:11px}
+.rv p{font-size:11.5px}
+.hint{font-size:10px;color:#f60;padding:0 7px 6px;text-align:right}
+
+/* ===== 버튼 ===== */
+.btns{display:flex;gap:4px;padding:8px;border-top:2px solid #1d4fc4;background:#f6f6f6}
+.btns div,.btns a{flex:1;text-align:center;padding:7px 0;font-weight:bold;font-size:13px;border:2px outset #ccc;background:#e9e9e9}
+.btns .go{text-decoration:none;background:linear-gradient(#ffb04d,#f60);color:#fff;border-color:#ffa040 #c50 #c50 #ffa040;text-shadow:1px 1px 0 #a40}
+.ft{background:#555;color:#bbb;font-size:10px;padding:8px;text-align:center}
+
+/* ===== 팝업 (script 없음: 체크박스) ===== */
+.tg{position:fixed;top:0;left:0;opacity:0;pointer-events:none}
+.pop{display:none;position:fixed;inset:0;z-index:50;align-items:center;justify-content:center;padding:16px}
+.dim{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.win{position:relative;width:100%;max-width:300px;background:#ece9d8;border:2px solid #0a246a;box-shadow:3px 3px 0 #000}
+.win .bar{background:linear-gradient(90deg,#0a246a,#a6caf0);color:#fff;font-size:11px;font-weight:bold;padding:3px 4px 3px 6px;display:flex;justify-content:space-between;align-items:center}
+.win .x{background:#ece9d8;color:#000;border:1px outset #fff;width:16px;height:14px;line-height:11px;text-align:center;font-size:11px;cursor:pointer}
+.win .in{padding:10px;display:flex;gap:10px}
+.ph{width:90px;aspect-ratio:3/4;background:#fff;border:2px inset #ccc;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:34px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.pi{font-size:11.5px}
+.pi .n{font-size:14px;font-weight:bold;color:#0a246a}
+.pi .j{color:#666;font-size:10.5px;margin-bottom:5px}
+.pi .t span{display:inline-block;background:#fff;border:1px solid #999;font-size:10px;padding:0 3px;margin:0 2px 3px 0}
+.pi .q{margin-top:5px;color:#c00;font-size:11px}
+.pi .q.none{color:#999}
+#c1:checked~.p1,#c2:checked~.p2,#c3:checked~.p3,#c4:checked~.p4{display:flex}
+
+.fixtop{position:sticky;top:0;z-index:20}
+.btns{position:sticky;bottom:0;z-index:20}
+.rp{text-decoration:none;background:linear-gradient(#1a0010,#4a0028);color:#ffd6e6;font-size:11px;font-weight:normal}
+.rp .rpt{display:block;font-family:Georgia,serif;font-style:italic;font-size:14px;font-weight:bold;color:#ff5c8a;text-shadow:0 0 6px #ff5c8a}
+.rp small{display:block;font-size:10px;color:#c98aa3;margin-top:3px}
+.gl{position:relative;display:inline-block;animation:gj 2.2s infinite}
+.gl::before,.gl::after{content:attr(data-t);position:absolute;left:0;top:0;width:100%;overflow:hidden}
+.gl::before{color:#0ff;animation:g1 2.2s infinite;clip-path:inset(0 0 55% 0)}
+.gl::after{color:#f0f;animation:g2 2.2s infinite;clip-path:inset(50% 0 0 0)}
+@keyframes gj{0%,86%,100%{transform:none}88%{transform:translate(2px,-1px) skewX(-8deg)}90%{transform:translate(-2px,1px)}92%{transform:translate(1px,0) skewX(6deg)}}
+@keyframes g1{0%,84%,100%{transform:none;opacity:0}86%{transform:translate(-3px,0);opacity:1}89%{transform:translate(3px,0);opacity:1;clip-path:inset(20% 0 40% 0)}92%{transform:translate(-1px,0);opacity:1}94%{opacity:0}}
+@keyframes g2{0%,84%,100%{transform:none;opacity:0}87%{transform:translate(3px,0);opacity:1}90%{transform:translate(-3px,0);opacity:1;clip-path:inset(60% 0 10% 0)}93%{transform:translate(2px,0);opacity:1}95%{opacity:0}}
+.rc{display:flex;align-items:center;gap:6px;padding:6px 7px;border-top:1px solid #ddd;cursor:pointer;font-size:11.5px}
+.rc:first-of-type{border-top:0}
+.rc:hover{background:#ffffe0}
+.rc b{color:#1d4fc4;text-decoration:underline;white-space:nowrap}
+.rc span{flex:1;color:#666;font-size:11px}
+.rc em{font-style:normal;font-size:10px;border:1px solid #999;padding:0 3px;color:#666}
+.rc em.hot{border-color:#f00;color:#f00}
+.cf{padding:14px 10px 10px;text-align:center;font-size:12px}
+.cf p{margin-bottom:12px;font-weight:bold}
+.yn{display:flex;gap:8px;justify-content:center}
+.yn span,.yn label{width:72px;padding:3px 0;border:2px outset #fff;background:#ece9d8;font-size:12px;cursor:pointer}
+.yn .yes{color:#aaa;text-shadow:1px 1px 0 #fff;cursor:not-allowed;border-color:#ddd}
+#c5:checked~.p5,#c6:checked~.p6,#c7:checked~.p7{display:flex}
+.spam{position:relative;width:100%;max-width:290px;text-align:center;padding:12px 10px 8px;background:#ff0;border:5px solid;animation:rb .4s steps(1) infinite;font-family:"Gulim",sans-serif;box-shadow:4px 4px 0 #000}
+@keyframes rb{0%{border-color:#f00}25%{border-color:#0f0}50%{border-color:#00f}75%{border-color:#f0f}}
+.sx{position:absolute;top:1px;right:3px;font-size:9px;color:#cc0;cursor:pointer}
+.s1{font-size:14px;font-weight:bold;color:#f00;animation:bl .5s steps(1) infinite}
+.s2{font-size:13px;font-weight:bold;color:#00c;margin:6px 0;line-height:1.35}
+.s2 b{font-size:14px;color:#f00;background:#0ff;padding:0 2px}
+.s3{background:#f00;color:#ff0;font-weight:bold;font-size:13px;padding:5px;transform:rotate(-2deg);margin:6px 4px}
+.s4{font-size:11px;color:#000;margin:5px 0}
+.s4 b{color:#f00;font-family:"Courier New",monospace}
+@property --n{syntax:"<integer>";initial-value:59;inherits:false}
+.cd{--n:59;counter-reset:n var(--n);animation:cdn 59s linear forwards,bl .5s steps(1) 59s infinite}
+.cd::after{content:counter(n,decimal-leading-zero)}
+@keyframes cdn{from{--n:59}to{--n:0}}
+.s5{display:block;background:linear-gradient(#0f0,#090);color:#fff;font-weight:bold;font-size:13px;padding:6px;border:3px outset #6f6;text-shadow:1px 1px 0 #000;cursor:pointer;animation:pz .6s ease-in-out infinite}
+@keyframes pz{50%{transform:scale(1.06)}}
+.s6{font-size:9px;color:#777;margin-top:6px;line-height:1.5}
+label.ad{cursor:pointer}
+.er{display:flex;gap:10px;align-items:flex-start;padding:14px 12px 12px;font-size:11.5px;text-align:left}
+.er .ic{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8a8a,#d00000);color:#fff;font-weight:bold;font-size:14px;line-height:28px;text-align:center;flex-shrink:0;border:1px solid #900}
+.er small{color:#888;font-size:10px}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- 왼쪽 광고 (PC) -->
+  <div class="side">
+    <div class="ad tall a1">판교 원룸<br>급매!!<em>보증금 0원?!</em><br>☎ 연락주세요</div>
+    <a class="ad sq rp" href="https://share.crack.wrtn.ai/52yosff" target="_blank"><span class="rpt">◀◀ Replay?</span>출연자 모집<small>당신의 X와<br>다시 만나는 14일</small></a>
+  </div>
+
+  <div class="main">
+    <input type="checkbox" class="tg" id="c1">
+    <input type="checkbox" class="tg" id="c2">
+    <input type="checkbox" class="tg" id="c3">
+    <input type="checkbox" class="tg" id="c4">
+    <input type="checkbox" class="tg" id="c5">
+    <input type="checkbox" class="tg" id="c6">
+    <input type="checkbox" class="tg" id="c7">
+
+    <div class="fixtop">
+    <div class="top"><span class="logoTxt">판교잡!!</span><div class="sch"><span>회사명, 직무 검색</span><b>검색</b></div></div>
+    <div class="gnb"><a href="#j1">채용정보</a><a href="#j2">기업리뷰</a><a href="#j3">연봉</a></div>
+    </div>
+    <div class="tick"><p><b>[급구]</b> 세모네모 스튜디오 인턴 마감 임박!!! &nbsp; ★에너지드링크 1+1★ &nbsp; <b>[속보]</b> 판교 원룸 급매</p></div>
+
+    <div class="cp tc" id="j1">
+      <div class="lg"><svg width="54" height="54" viewBox="0 0 120 120" aria-label="세모네모 스튜디오 로고"><g fill="#1c2340"><path d="M14 46 l4 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 z"/><rect x="78" y="8" width="6" height="18" rx="3" transform="rotate(-18 81 17)"/><rect x="90" y="18" width="6" height="16" rx="3" transform="rotate(32 93 26)"/><path d="M40 46 Q44 42 48 46 L70 86 Q72 92 66 93 L24 96 Q18 96 20 90 Z"/><rect x="54" y="30" width="38" height="38" rx="5" transform="rotate(14 73 49)"/></g><g fill="#fff"><rect x="34" y="74" width="5" height="11" rx="2.5"/><rect x="45" y="73" width="5" height="11" rx="2.5"/><rect x="65" y="44" width="5" height="11" rx="2.5" transform="rotate(14 67 49)"/><rect x="76" y="46" width="5" height="11" rx="2.5" transform="rotate(14 78 51)"/></g><ellipse cx="60" cy="74" rx="54" ry="15" fill="none" stroke="#1c2340" stroke-width="5" transform="rotate(-16 60 74)" stroke-dasharray="190 18"/></svg></div>
+      <div><div class="co"><b>(주)세모네모 스튜디오</b> ♡관심기업</div>
+      <div class="ci">게임 소프트웨어 개발 · 사원 4명 · 판교</div></div>
+    </div>
+
+    <div class="body">
+    <!-- ===== 채용정보 ===== -->
+    <div class="tc">
+    <div class="hd">
+      <span class="bd r">급구</span><span class="bd o">NEW</span><span class="bd o">D-3</span>
+      <h1>[판교/중식제공/<u>정규직전환</u>/스톡옵션] 함께 성장할 게임 개발 인턴 모집!!</h1>
+      <div class="mt">조회 <b>12,840</b> · 지원자 <b>3</b>명 · 수정 14회</div>
+    </div>
+
+    <label class="ad wide a2 mob" for="c6">★편의점 야간 알바★<br><span class="gl" data-t="이상한 손님 응대 가능자">이상한 손님 응대 가능자</span></label>
+
+    <div class="box">
+      <div class="bt">모집요강</div>
+      <table>
+        <tr><th>고용형태</th><td>인턴 3개월 → 정규직 전환 검토</td></tr>
+        <tr><th>근무지</th><td>판교역 도보 20분</td></tr>
+        <tr><th>근무시간</th><td>10:00~19:00 · 인턴 야근 <b>절대 금지</b></td></tr>
+        <tr><th>자격요건</th><td><b>쉽게 도망가지 않는 분</b></td></tr>
+        <tr><th>우대사항</th><td>운전면허 (장롱면허 환영)</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <div class="bt">복리후생</div>
+      <div class="wf">
+        <div>🍚 중식 제공</div>
+        <div>🥤 탕비실 (에드 반입 금지)</div>
+        <div>🌙 밤 11시 자동 소등</div>
+        <div>🚙 외근 다수</div>
+      </div>
+    </div>
+    </div>
+
+    <!-- ===== 기업리뷰 ===== -->
+    <div class="tc" id="j2">
+    <div class="box">
+      <div class="bt">기업리뷰 (4) <span class="avg">평균 ★4.0</span></div>
+      <div class="rv">
+        <label class="pf" for="c1">🐶</label>
+        <div><label class="nm" for="c1"><b>판교야행성</b> <i>개발 · 3년차</i></label><div class="st">★★★★☆</div><p>밖에 나갈 일이 많아서 좋음</p></div>
+      </div>
+      <div class="rv">
+        <label class="pf" for="c2">🐺</label>
+        <div><label class="nm" for="c2"><b>외근가자</b> <i>대표 · 5년차</i></label><div class="st">★★★★★</div><p>최고의 회사입니다 <span class="self">(본인 작성)</span></p></div>
+      </div>
+      <div class="rv">
+        <label class="pf" for="c3">🐈‍⬛</label>
+        <div><label class="nm" for="c3"><b>못생긴거싫어</b> <i>디자인 · 3년차</i></label><div class="st">★★★☆☆</div><p>대표가 자주 사라짐</p></div>
+      </div>
+      <div class="rv">
+        <label class="pf" for="c4">🐻</label>
+        <div><label class="nm" for="c4"><b>보리차</b> <i>사운드·QA · 3년차</i></label><div class="st">★★★★☆</div><p>사람은 좋은데 체계가 없음</p></div>
+      </div>
+      <div class="hint">▲ 프로필을 눌러보세요</div>
+    </div>
+    <a class="ad wide rp mob" href="https://share.crack.wrtn.ai/52yosff" target="_blank"><span class="rpt">◀◀ Replay?</span>연애 리얼리티 출연자 모집<small>전 연인과 함께 지원 가능 · 14일</small></a>
+    </div>
+
+    <!-- ===== 연봉 ===== -->
+    <div class="tc" id="j3">
+    <div class="box">
+      <div class="bt">연봉정보</div>
+      <table>
+        <tr><th>평균연봉</th><td><b>비공개</b> (면접 후 결정)</td></tr>
+        <tr><th>인턴급여</th><td>최저시급 이상 <span class="gr">(아마도)</span></td></tr>
+        <tr><th>스톡옵션</th><td>차기작 흥행 시 가치 상승</td></tr>
+      </table>
+    </div>
+    <div class="box">
+      <div class="bt">직원 만족도</div>
+      <div class="bar"><span>연봉</span><b class="tr"><i style="width:35%"></i></b><em>35%</em></div>
+      <div class="bar"><span>동료</span><b class="tr"><i style="width:92%"></i></b><em>92%</em></div>
+      <div class="bar"><span>체계</span><b class="tr"><i style="width:8%"></i></b><em>8%</em></div>
+      <div class="bar"><span>대표 출근율</span><b class="tr"><i style="width:41%"></i></b><em>41%</em></div>
+    </div>
+    <label class="ad wide a3 mob" for="c7">&gt; 연봉 협상 잘하는 법_<br>&gt; 클릭_</label>
+    </div>
+    </div>
+
+    <div class="box" id="rec">
+      <div class="bt">이 공고를 본 사람들이 본 공고</div>
+      <label class="rc" for="c5"><b>○○ 강아지 훈련소</b><span>훈련 보조 · 아침형 인간 우대</span><em>D-5</em></label>
+      <label class="rc" for="c5"><b>시사다큐 제작사</b><span>조연출 · 야근 많음</span><em>상시</em></label>
+      <label class="rc" for="c5"><b>뷰티 인플루언서</b><span>촬영 어시스턴트 · 팔로워 50만</span><em class="hot">급구</em></label>
+      <label class="rc" for="c5"><b>○○ 액션스쿨</b><span>보조 출연 · 체력 좋은 분</span><em>D-2</em></label>
+      <label class="rc" for="c5"><b>프리랜서 번역팀</b><span>영·불·스페인어 검수</span><em>D-10</em></label>
+      <label class="rc" for="c5"><b>○○ 오케스트라</b><span>악보 정리 · 첼로 파트</span><em>D-7</em></label>
+    </div>
+
+    <div class="btns"><div>♡ 스크랩</div><a class="go" href="여기에_플레이_링크" target="_top">즉시지원 ▶</a></div>
+    <div class="ft">ⓒ 판교잡</div>
+
+    <!-- 팝업 1: 공시안 -->
+    <div class="pop p1"><label class="dim" for="c1"></label>
+      <div class="win"><div class="bar">프로필 - 판교야행성 <label class="x" for="c1">×</label></div>
+        <div class="in"><div class="ph">🐶<!-- <img src="사진주소"> --></div>
+          <div class="pi"><div class="n">공시안</div><div class="j">26 · 프로그래머 (3년차 막내)</div>
+            <div class="t"><span>#저전력</span><span>#야행성</span><span>#괴담덕후</span></div>
+            <div class="q">개발합니다</div></div></div></div></div>
+
+    <!-- 팝업 2: 고요한 -->
+    <div class="pop p2"><label class="dim" for="c2"></label>
+      <div class="win"><div class="bar">프로필 - 외근가자 <label class="x" for="c2">×</label></div>
+        <div class="in"><div class="ph">🐺<!-- <img src="사진주소"> --></div>
+          <div class="pi"><div class="n">고요한</div><div class="j">33 · 대표</div>
+            <div class="t"><span>#능글</span><span>#방랑벽</span><span>#자리비움</span></div>
+            <div class="q">세모네모 대표 고요한입니다 ^^ 연락 주세요</div></div></div></div></div>
+
+    <!-- 팝업 3: 서윤재 -->
+    <div class="pop p3"><label class="dim" for="c3"></label>
+      <div class="win"><div class="bar">프로필 - 못생긴거싫어 <label class="x" for="c3">×</label></div>
+        <div class="in"><div class="ph">🐈‍⬛<!-- <img src="사진주소"> --></div>
+          <div class="pi"><div class="n">서윤재</div><div class="j">30 · 아트 디렉터</div>
+            <div class="t"><span>#무표정</span><span>#빈말못함</span><span>#칼퇴</span></div>
+            <div class="q none">(작성 안 함)</div></div></div></div></div>
+
+
+    <!-- 추천공고 확인창 -->
+    <div class="pop p5"><label class="dim" for="c5"></label>
+      <div class="win"><div class="bar">판교잡 <label class="x" for="c5">×</label></div>
+        <div class="cf"><p>진짜 다른 데에 지원하시게요?🥹</p>
+          <div class="yn"><span class="yes">예</span><label class="no" for="c5">아니요</label></div></div></div></div>
+
+
+    <!-- 편의점 광고: 잘못된 주소 -->
+    <div class="pop p6"><label class="dim" for="c6"></label>
+      <div class="win"><div class="bar">오류 <label class="x" for="c6">×</label></div>
+        <div class="er"><span class="ic">✕</span><div><b>잘못된 주소입니다.</b><br>요청하신 페이지를 찾을 수 없습니다.<br><small>오류 코드: 404</small></div></div>
+        <div class="yn" style="padding-bottom:10px"><label class="no" for="c6">확인</label></div></div></div>
+
+
+    <!-- 연봉 협상 광고: 스팸 -->
+    <div class="pop p7"><label class="dim" for="c7"></label>
+      <div class="spam">
+        <label class="sx" for="c7">x</label>
+        <div class="s1">🎉🎉 축하합니다!! 🎉🎉</div>
+        <div class="s2">당신은 <b>999,999</b>번째<br>방문자입니다!!!</div>
+        <div class="s3">💰 연봉 협상 비법 💰<br>무료 증정!!</div>
+        <div class="s4">⏰ 남은 시간 <b class="cd">00:00:</b></div>
+        <label class="s5" for="c7">▶▶ 지금 바로 받기 ◀◀</label>
+        <div class="s6">※ 비법을 받으시려면 대표님께 직접 문의하세요<br>※ 오늘 단 하루!! 놓치면 후회!!</div>
+      </div></div>
+
+    <!-- 팝업 4: 임강록 -->
+    <div class="pop p4"><label class="dim" for="c4"></label>
+      <div class="win"><div class="bar">프로필 - 보리차 <label class="x" for="c4">×</label></div>
+        <div class="in"><div class="ph">🐻<!-- <img src="사진주소"> --></div>
+          <div class="pi"><div class="n">임강록</div><div class="j">29 · 사운드 겸 QA</div>
+            <div class="t"><span>#다정</span><span>#단호</span><span>#잔소리</span></div>
+            <div class="q">사운드와 QA를 담당하고 있습니다.</div></div></div></div></div>
+  </div>
+
+  <!-- 오른쪽 광고 (PC) -->
+  <div class="side">
+    <div class="ad sq a4">에너지드링크<br>1+1<br><small>판교점 한정</small></div>
+    <label class="ad tall a2" for="c6">★편의점★<br>야간 알바<br>구합니다<br><br><small>무사고 보장 X</small></label>
+  </div>
+
+</div>
+</body>
+</html>
